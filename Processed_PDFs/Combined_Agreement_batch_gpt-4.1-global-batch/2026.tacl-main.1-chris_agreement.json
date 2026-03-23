@@ -1,0 +1,72 @@
+{
+  "paper_id": "2026.tacl-main.1",
+  "skip": false,
+  "aligned_subtasks": [
+    {
+      "paper_experiment_id": "2026.tacl-main.1-1",
+      "llm": {
+        "paper_experiment_id": "2026.tacl-main.1-1",
+        "nlp_task_type": "Ordinal / scalar rating",
+        "guidelines_released": "No",
+        "iaa_metric_name": [
+          "Krippendorff's α"
+        ],
+        "iaa_value": [
+          "0.4"
+        ],
+        "annotators_per_item": "3",
+        "total_annotators": "77",
+        "total_annotated_items": "2000",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Profilic",
+        "crowd_qualifications_screening": "Yes",
+        "annotator_training": "No",
+        "language_proficiency": "Not reported",
+        "expertise_level": "Low (e.g. Crowd)",
+        "payment_currency": "USD",
+        "compensation": "1025",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "No",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "Yes",
+        "disagreement_resolution_adjudication": "NA"
+      },
+      "human": {
+        "paper_experiment_id": "2026.tacl-main.1-1",
+        "nlp_task_type": "Ordinal / scalar rating",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "Krippendorff's α"
+        ],
+        "iaa_value": [
+          "0.4"
+        ],
+        "annotators_per_item": "3",
+        "total_annotators": "77",
+        "total_annotated_items": "2000",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Profilic",
+        "crowd_qualifications_screening": "Yes",
+        "annotator_training": "No",
+        "language_proficiency": "Native",
+        "expertise_level": "Medium (e.g. Student in the relevant field)",
+        "payment_currency": "USD",
+        "compensation": "1025",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "Yes",
+        "education_reported": "Yes",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "NA"
+      },
+      "match_confidence": "medium"
+    }
+  ],
+  "match_method": "llm",
+  "annotator": "chris"
+}

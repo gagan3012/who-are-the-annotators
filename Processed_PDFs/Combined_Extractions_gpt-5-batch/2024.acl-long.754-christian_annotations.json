@@ -1,0 +1,36 @@
+{
+  "paper_id": "2024.acl-long.754-christian",
+  "skip": false,
+  "experiments": [
+    {
+      "paper_experiment_id": "2024.acl-long.754-christian-1",
+      "nlp_task_type": "Closed-label classification",
+      "guidelines_released": "Yes",
+      "iaa_metric_name": [
+        "Krippendorff's α"
+      ],
+      "iaa_value": [
+        "0.81"
+      ],
+      "annotators_per_item": "3",
+      "total_annotators": "Not reported",
+      "total_annotated_items": "10625",
+      "items_per_annotator": "20",
+      "recruitment": "Profilic",
+      "crowd_qualifications_screening": "Yes",
+      "annotator_training": "Yes",
+      "language_proficiency": "Native",
+      "expertise_level": "Low (e.g. Crowd)",
+      "payment_currency": "USD",
+      "compensation": "13.5",
+      "age_reported": "No",
+      "gender_reported": "No",
+      "nation_origin_reported": "No",
+      "nation_residence_reported": "Yes",
+      "education_reported": "Yes",
+      "political_orientation_reported": "No",
+      "quality_control_filtering": "No",
+      "disagreement_resolution_adjudication": "Yes"
+    }
+  ]
+}

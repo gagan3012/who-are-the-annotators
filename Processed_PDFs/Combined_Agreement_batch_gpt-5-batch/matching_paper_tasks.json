@@ -1,0 +1,1976 @@
+[
+  {
+    "custom_id": "match-2021.acl-long.247-subhadeep",
+    "llm_subtasks": [
+      {
+        "paper_experiment_id": "2021.acl-long.247-subhadeep-lisa-1",
+        "nlp_task_type": "Closed-label classification",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "Fleiss' κ"
+        ],
+        "iaa_value": [
+          "NA"
+        ],
+        "annotators_per_item": "Not reported",
+        "total_annotators": "8",
+        "total_annotated_items": "27900",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Recruiting not via crowdsourcing platform",
+        "crowd_qualifications_screening": "NA",
+        "annotator_training": "Yes",
+        "language_proficiency": "Not reported",
+        "expertise_level": "Not reported",
+        "payment_currency": "Not reported",
+        "compensation": "Not reported",
+        "age_reported": "Yes",
+        "gender_reported": "Yes",
+        "nation_origin_reported": "Yes",
+        "nation_residence_reported": "No",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "Yes"
+      }
+    ],
+    "human_subtasks": [
+      {
+        "paper_experiment_id": "2021.acl-long.247-1",
+        "nlp_task_type": "Closed-label classification",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "Fleiss' κ"
+        ],
+        "iaa_value": [
+          "0.58"
+        ],
+        "annotators_per_item": "Not reported",
+        "total_annotators": "8",
+        "total_annotated_items": "27900",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Recruiting not via crowdsourcing platform",
+        "crowd_qualifications_screening": "Not reported",
+        "annotator_training": "Yes",
+        "language_proficiency": "Not reported",
+        "expertise_level": "Medium (e.g. Student in the relevant field)",
+        "payment_currency": "Not reported",
+        "compensation": "Not reported",
+        "age_reported": "Yes",
+        "gender_reported": "Yes",
+        "nation_origin_reported": "Yes",
+        "nation_residence_reported": "No",
+        "education_reported": "Yes",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "Yes",
+        "disagreement_resolution_adjudication": "Yes"
+      }
+    ],
+    "paper_id": "2021.acl-long.247"
+  },
+  {
+    "custom_id": "match-2021.acl-long.247-lisa",
+    "llm_subtasks": [
+      {
+        "paper_experiment_id": "2021.acl-long.247-subhadeep-lisa-1",
+        "nlp_task_type": "Closed-label classification",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "Fleiss' κ"
+        ],
+        "iaa_value": [
+          "NA"
+        ],
+        "annotators_per_item": "Not reported",
+        "total_annotators": "8",
+        "total_annotated_items": "27900",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Recruiting not via crowdsourcing platform",
+        "crowd_qualifications_screening": "NA",
+        "annotator_training": "Yes",
+        "language_proficiency": "Not reported",
+        "expertise_level": "Not reported",
+        "payment_currency": "Not reported",
+        "compensation": "Not reported",
+        "age_reported": "Yes",
+        "gender_reported": "Yes",
+        "nation_origin_reported": "Yes",
+        "nation_residence_reported": "No",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "Yes"
+      }
+    ],
+    "human_subtasks": [
+      {
+        "paper_experiment_id": "2021.acl-long.247-1",
+        "nlp_task_type": "Closed-label classification",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "Fleiss' κ"
+        ],
+        "iaa_value": [
+          "0.58"
+        ],
+        "annotators_per_item": "Not reported",
+        "total_annotators": "8",
+        "total_annotated_items": "27900",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Not reported",
+        "crowd_qualifications_screening": "Not reported",
+        "annotator_training": "Yes",
+        "language_proficiency": "Not reported",
+        "expertise_level": "Medium (e.g. Student in the relevant field)",
+        "payment_currency": "Other",
+        "compensation": "Annotators were appointed as full-time employees with full standard benefits.",
+        "age_reported": "Yes",
+        "gender_reported": "Yes",
+        "nation_origin_reported": "Yes",
+        "nation_residence_reported": "No",
+        "education_reported": "Yes",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "Yes",
+        "disagreement_resolution_adjudication": "Yes"
+      }
+    ],
+    "paper_id": "2021.acl-long.247"
+  },
+  {
+    "custom_id": "match-2021.acl-long.537-lisa",
+    "llm_subtasks": [
+      {
+        "paper_experiment_id": "2021.acl-long.537-lisa-lotta-1",
+        "nlp_task_type": "Open-ended generation or transformation",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "Not reported"
+        ],
+        "iaa_value": [
+          "NA"
+        ],
+        "annotators_per_item": "Not reported",
+        "total_annotators": "Not reported",
+        "total_annotated_items": "2549",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Amazon Turks",
+        "crowd_qualifications_screening": "Yes",
+        "annotator_training": "No",
+        "language_proficiency": "Not reported",
+        "expertise_level": "Low (e.g. Crowd)",
+        "payment_currency": "Not reported",
+        "compensation": "$1.37 (for threads with 5 or fewer emails) or $2 (for threads with more than 5 emails) for writing the short and long summaries",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "No",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "Yes",
+        "disagreement_resolution_adjudication": "NA"
+      },
+      {
+        "paper_experiment_id": "2021.acl-long.537-lisa-lotta-2",
+        "nlp_task_type": "Ordinal / scalar rating",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "Krippendorff's α",
+          "Krippendorff's α"
+        ],
+        "iaa_value": [
+          "NA",
+          "NA"
+        ],
+        "annotators_per_item": "3",
+        "total_annotators": "Not reported",
+        "total_annotated_items": "100",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Amazon Turks",
+        "crowd_qualifications_screening": "Not reported",
+        "annotator_training": "No",
+        "language_proficiency": "Not reported",
+        "expertise_level": "Low (e.g. Crowd)",
+        "payment_currency": "Not reported",
+        "compensation": "$0.6",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "No",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "NA"
+      }
+    ],
+    "human_subtasks": [
+      {
+        "paper_experiment_id": "2021.acl-long.537-1",
+        "nlp_task_type": "Open-ended generation or transformation",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "Krippendorff's α"
+        ],
+        "iaa_value": [
+          "NA"
+        ],
+        "annotators_per_item": "Not reported",
+        "total_annotators": "Not reported",
+        "total_annotated_items": "100",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Amazon Turks",
+        "crowd_qualifications_screening": "Yes",
+        "annotator_training": "Yes",
+        "language_proficiency": "Not reported",
+        "expertise_level": "Not reported",
+        "payment_currency": "USD",
+        "compensation": "We pay annotators $0.60 per HIT.",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "No",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "NA"
+      }
+    ],
+    "paper_id": "2021.acl-long.537"
+  },
+  {
+    "custom_id": "match-2021.acl-long.537-lotta",
+    "llm_subtasks": [
+      {
+        "paper_experiment_id": "2021.acl-long.537-lisa-lotta-1",
+        "nlp_task_type": "Open-ended generation or transformation",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "Not reported"
+        ],
+        "iaa_value": [
+          "NA"
+        ],
+        "annotators_per_item": "Not reported",
+        "total_annotators": "Not reported",
+        "total_annotated_items": "2549",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Amazon Turks",
+        "crowd_qualifications_screening": "Yes",
+        "annotator_training": "No",
+        "language_proficiency": "Not reported",
+        "expertise_level": "Low (e.g. Crowd)",
+        "payment_currency": "Not reported",
+        "compensation": "$1.37 (for threads with 5 or fewer emails) or $2 (for threads with more than 5 emails) for writing the short and long summaries",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "No",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "Yes",
+        "disagreement_resolution_adjudication": "NA"
+      },
+      {
+        "paper_experiment_id": "2021.acl-long.537-lisa-lotta-2",
+        "nlp_task_type": "Ordinal / scalar rating",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "Krippendorff's α",
+          "Krippendorff's α"
+        ],
+        "iaa_value": [
+          "NA",
+          "NA"
+        ],
+        "annotators_per_item": "3",
+        "total_annotators": "Not reported",
+        "total_annotated_items": "100",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Amazon Turks",
+        "crowd_qualifications_screening": "Not reported",
+        "annotator_training": "No",
+        "language_proficiency": "Not reported",
+        "expertise_level": "Low (e.g. Crowd)",
+        "payment_currency": "Not reported",
+        "compensation": "$0.6",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "No",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "NA"
+      }
+    ],
+    "human_subtasks": [
+      {
+        "paper_experiment_id": "2021.acl-long.537-1",
+        "nlp_task_type": "Open-ended generation or transformation",
+        "guidelines_released": "No",
+        "iaa_metric_name": [
+          "Not reported"
+        ],
+        "iaa_value": [
+          "NA"
+        ],
+        "annotators_per_item": "Not reported",
+        "total_annotators": "Not reported",
+        "total_annotated_items": "3000",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Amazon Turks",
+        "crowd_qualifications_screening": "Yes",
+        "annotator_training": "No",
+        "language_proficiency": "Not reported",
+        "expertise_level": "Low (e.g. Crowd)",
+        "payment_currency": "Not reported",
+        "compensation": "Not reported",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "Yes",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "Yes",
+        "disagreement_resolution_adjudication": "NA"
+      },
+      {
+        "paper_experiment_id": "2021.acl-long.537-1",
+        "nlp_task_type": "Ordinal / scalar rating",
+        "guidelines_released": "No",
+        "iaa_metric_name": [
+          "Krippendorff's α"
+        ],
+        "iaa_value": [
+          "NA"
+        ],
+        "annotators_per_item": "3",
+        "total_annotators": "Not reported",
+        "total_annotated_items": "100",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Amazon Turks",
+        "crowd_qualifications_screening": "Not reported",
+        "annotator_training": "No",
+        "language_proficiency": "Not reported",
+        "expertise_level": "Low (e.g. Crowd)",
+        "payment_currency": "USD",
+        "compensation": "$0.60 per HIT",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "No",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "NA"
+      }
+    ],
+    "paper_id": "2021.acl-long.537"
+  },
+  {
+    "custom_id": "match-2021.acl-long.566-lisa",
+    "llm_subtasks": [
+      {
+        "paper_experiment_id": "2021.acl-long.566-lisa-maria-1",
+        "nlp_task_type": "Closed-label classification",
+        "guidelines_released": "No",
+        "iaa_metric_name": [
+          "Not reported"
+        ],
+        "iaa_value": [
+          "NA"
+        ],
+        "annotators_per_item": "Not reported",
+        "total_annotators": "Not reported",
+        "total_annotated_items": "769",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Any authors as annotators",
+        "crowd_qualifications_screening": "NA",
+        "annotator_training": "No",
+        "language_proficiency": "Not reported",
+        "expertise_level": "Not reported",
+        "payment_currency": "NA",
+        "compensation": "Not reported",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "No",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "NA"
+      }
+    ],
+    "human_subtasks": [
+      {
+        "paper_experiment_id": "2021.acl-long.566-1",
+        "nlp_task_type": "Other",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "Not reported"
+        ],
+        "iaa_value": [
+          "NA"
+        ],
+        "annotators_per_item": "Not reported",
+        "total_annotators": "Not reported",
+        "total_annotated_items": "769",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Not reported",
+        "crowd_qualifications_screening": "Not reported",
+        "annotator_training": "No",
+        "language_proficiency": "Not reported",
+        "expertise_level": "High (e.g. Expert)",
+        "payment_currency": "Not reported",
+        "compensation": "Not reported",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "No",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "NA"
+      }
+    ],
+    "paper_id": "2021.acl-long.566"
+  },
+  {
+    "custom_id": "match-2023.acl-long.711-subhadeep",
+    "llm_subtasks": [
+      {
+        "paper_experiment_id": "2023.acl-long.711-subhadeep-yanran-lisa-maria-1",
+        "nlp_task_type": "Closed-label classification",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "Fleiss' κ"
+        ],
+        "iaa_value": [
+          "0.31"
+        ],
+        "annotators_per_item": "3",
+        "total_annotators": "14",
+        "total_annotated_items": "15000",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Other crowdsourcing platform",
+        "crowd_qualifications_screening": "Yes",
+        "annotator_training": "Yes",
+        "language_proficiency": "Mixed",
+        "expertise_level": "Low (e.g. Crowd)",
+        "payment_currency": "USD",
+        "compensation": "16",
+        "age_reported": "Yes",
+        "gender_reported": "Yes",
+        "nation_origin_reported": "Yes",
+        "nation_residence_reported": "Yes",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "Yes"
+      }
+    ],
+    "human_subtasks": [
+      {
+        "paper_experiment_id": "2023.acl-long.711-1",
+        "nlp_task_type": "Open-ended generation or transformation",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "Fleiss' κ"
+        ],
+        "iaa_value": [
+          "0.31"
+        ],
+        "annotators_per_item": "3",
+        "total_annotators": "14",
+        "total_annotated_items": "15000",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Other crowdsourcing platform",
+        "crowd_qualifications_screening": "Not reported",
+        "annotator_training": "Yes",
+        "language_proficiency": "Native",
+        "expertise_level": "High (e.g. Expert)",
+        "payment_currency": "USD",
+        "compensation": "16",
+        "age_reported": "Yes",
+        "gender_reported": "Yes",
+        "nation_origin_reported": "Yes",
+        "nation_residence_reported": "Yes",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "Yes",
+        "disagreement_resolution_adjudication": "NA"
+      }
+    ],
+    "paper_id": "2023.acl-long.711"
+  },
+  {
+    "custom_id": "match-2023.acl-long.711-yanran",
+    "llm_subtasks": [
+      {
+        "paper_experiment_id": "2023.acl-long.711-subhadeep-yanran-lisa-maria-1",
+        "nlp_task_type": "Closed-label classification",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "Fleiss' κ"
+        ],
+        "iaa_value": [
+          "0.31"
+        ],
+        "annotators_per_item": "3",
+        "total_annotators": "14",
+        "total_annotated_items": "15000",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Other crowdsourcing platform",
+        "crowd_qualifications_screening": "Yes",
+        "annotator_training": "Yes",
+        "language_proficiency": "Mixed",
+        "expertise_level": "Low (e.g. Crowd)",
+        "payment_currency": "USD",
+        "compensation": "16",
+        "age_reported": "Yes",
+        "gender_reported": "Yes",
+        "nation_origin_reported": "Yes",
+        "nation_residence_reported": "Yes",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "Yes"
+      }
+    ],
+    "human_subtasks": [
+      {
+        "paper_experiment_id": "2023.acl-long.711-1",
+        "nlp_task_type": "Closed-label classification",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "Total agreement",
+          "Majority agreement",
+          "Fleiss' κ"
+        ],
+        "iaa_value": [
+          "NA",
+          "NA",
+          "0.31"
+        ],
+        "annotators_per_item": "3",
+        "total_annotators": "14",
+        "total_annotated_items": "15000",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Other crowdsourcing platform",
+        "crowd_qualifications_screening": "Yes",
+        "annotator_training": "Yes",
+        "language_proficiency": "Mixed",
+        "expertise_level": "Not reported",
+        "payment_currency": "USD",
+        "compensation": "16",
+        "age_reported": "Yes",
+        "gender_reported": "Yes",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "Yes",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "Yes"
+      },
+      {
+        "paper_experiment_id": "2023.acl-long.711-1",
+        "nlp_task_type": "Closed-label classification",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "Total agreement",
+          "Other"
+        ],
+        "iaa_value": [
+          "NA",
+          "NA"
+        ],
+        "annotators_per_item": "3",
+        "total_annotators": "14",
+        "total_annotated_items": "15000",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Other crowdsourcing platform",
+        "crowd_qualifications_screening": "Yes",
+        "annotator_training": "Yes",
+        "language_proficiency": "Mixed",
+        "expertise_level": "Not reported",
+        "payment_currency": "USD",
+        "compensation": "16",
+        "age_reported": "Yes",
+        "gender_reported": "Yes",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "Yes",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "Yes"
+      },
+      {
+        "paper_experiment_id": "2023.acl-long.711-1",
+        "nlp_task_type": "Closed-label classification",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "Not reported"
+        ],
+        "iaa_value": [
+          "NA"
+        ],
+        "annotators_per_item": "3",
+        "total_annotators": "14",
+        "total_annotated_items": "15000",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Other crowdsourcing platform",
+        "crowd_qualifications_screening": "Yes",
+        "annotator_training": "Yes",
+        "language_proficiency": "Mixed",
+        "expertise_level": "Not reported",
+        "payment_currency": "USD",
+        "compensation": "16",
+        "age_reported": "Yes",
+        "gender_reported": "Yes",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "Yes",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "Yes"
+      }
+    ],
+    "paper_id": "2023.acl-long.711"
+  },
+  {
+    "custom_id": "match-2023.acl-long.711-lisa",
+    "llm_subtasks": [
+      {
+        "paper_experiment_id": "2023.acl-long.711-subhadeep-yanran-lisa-maria-1",
+        "nlp_task_type": "Closed-label classification",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "Fleiss' κ"
+        ],
+        "iaa_value": [
+          "0.31"
+        ],
+        "annotators_per_item": "3",
+        "total_annotators": "14",
+        "total_annotated_items": "15000",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Other crowdsourcing platform",
+        "crowd_qualifications_screening": "Yes",
+        "annotator_training": "Yes",
+        "language_proficiency": "Mixed",
+        "expertise_level": "Low (e.g. Crowd)",
+        "payment_currency": "USD",
+        "compensation": "16",
+        "age_reported": "Yes",
+        "gender_reported": "Yes",
+        "nation_origin_reported": "Yes",
+        "nation_residence_reported": "Yes",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "Yes"
+      }
+    ],
+    "human_subtasks": [
+      {
+        "paper_experiment_id": "2023.acl-long.711-1",
+        "nlp_task_type": "Closed-label classification",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "Fleiss' κ"
+        ],
+        "iaa_value": [
+          "0.31"
+        ],
+        "annotators_per_item": "3",
+        "total_annotators": "14",
+        "total_annotated_items": "15000",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Other crowdsourcing platform",
+        "crowd_qualifications_screening": "Yes",
+        "annotator_training": "Yes",
+        "language_proficiency": "Mixed",
+        "expertise_level": "Low (e.g. Crowd)",
+        "payment_currency": "USD",
+        "compensation": "16",
+        "age_reported": "Yes",
+        "gender_reported": "Yes",
+        "nation_origin_reported": "Yes",
+        "nation_residence_reported": "Yes",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "NA"
+      }
+    ],
+    "paper_id": "2023.acl-long.711"
+  },
+  {
+    "custom_id": "match-2023.acl-long.711-maria",
+    "llm_subtasks": [
+      {
+        "paper_experiment_id": "2023.acl-long.711-subhadeep-yanran-lisa-maria-1",
+        "nlp_task_type": "Closed-label classification",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "Fleiss' κ"
+        ],
+        "iaa_value": [
+          "0.31"
+        ],
+        "annotators_per_item": "3",
+        "total_annotators": "14",
+        "total_annotated_items": "15000",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Other crowdsourcing platform",
+        "crowd_qualifications_screening": "Yes",
+        "annotator_training": "Yes",
+        "language_proficiency": "Mixed",
+        "expertise_level": "Low (e.g. Crowd)",
+        "payment_currency": "USD",
+        "compensation": "16",
+        "age_reported": "Yes",
+        "gender_reported": "Yes",
+        "nation_origin_reported": "Yes",
+        "nation_residence_reported": "Yes",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "Yes"
+      }
+    ],
+    "human_subtasks": [
+      {
+        "paper_experiment_id": "2023.acl-long.711-1",
+        "nlp_task_type": "Closed-label classification",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "Total agreement",
+          "Majority agreement",
+          "Fleiss' κ"
+        ],
+        "iaa_value": [
+          "NA",
+          "NA",
+          "0.31"
+        ],
+        "annotators_per_item": "3",
+        "total_annotators": "14",
+        "total_annotated_items": "15000",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Other crowdsourcing platform",
+        "crowd_qualifications_screening": "Yes",
+        "annotator_training": "Yes",
+        "language_proficiency": "Mixed",
+        "expertise_level": "Not reported",
+        "payment_currency": "USD",
+        "compensation": "16",
+        "age_reported": "Yes",
+        "gender_reported": "Yes",
+        "nation_origin_reported": "Yes",
+        "nation_residence_reported": "No",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "Yes",
+        "disagreement_resolution_adjudication": "NA"
+      },
+      {
+        "paper_experiment_id": "2023.acl-long.711-1",
+        "nlp_task_type": "Closed-label classification",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "Total agreement",
+          "Majority agreement"
+        ],
+        "iaa_value": [
+          "NA",
+          "NA"
+        ],
+        "annotators_per_item": "3",
+        "total_annotators": "14",
+        "total_annotated_items": "15000",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Other crowdsourcing platform",
+        "crowd_qualifications_screening": "Yes",
+        "annotator_training": "Yes",
+        "language_proficiency": "Mixed",
+        "expertise_level": "Not reported",
+        "payment_currency": "USD",
+        "compensation": "16",
+        "age_reported": "Yes",
+        "gender_reported": "Yes",
+        "nation_origin_reported": "Yes",
+        "nation_residence_reported": "No",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "Yes",
+        "disagreement_resolution_adjudication": "Yes"
+      },
+      {
+        "paper_experiment_id": "2023.acl-long.711-1",
+        "nlp_task_type": "Closed-label classification",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "Majority agreement"
+        ],
+        "iaa_value": [
+          "NA"
+        ],
+        "annotators_per_item": "3",
+        "total_annotators": "14",
+        "total_annotated_items": "15000",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Other crowdsourcing platform",
+        "crowd_qualifications_screening": "Yes",
+        "annotator_training": "Yes",
+        "language_proficiency": "Mixed",
+        "expertise_level": "Not reported",
+        "payment_currency": "USD",
+        "compensation": "16",
+        "age_reported": "Yes",
+        "gender_reported": "Yes",
+        "nation_origin_reported": "Yes",
+        "nation_residence_reported": "No",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "Yes",
+        "disagreement_resolution_adjudication": "NA"
+      }
+    ],
+    "paper_id": "2023.acl-long.711"
+  },
+  {
+    "custom_id": "match-2024.acl-long.754-christian",
+    "llm_subtasks": [
+      {
+        "paper_experiment_id": "2024.acl-long.754-christian-1",
+        "nlp_task_type": "Closed-label classification",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "Krippendorff's α"
+        ],
+        "iaa_value": [
+          "0.81"
+        ],
+        "annotators_per_item": "3",
+        "total_annotators": "Not reported",
+        "total_annotated_items": "10625",
+        "items_per_annotator": "20",
+        "recruitment": "Profilic",
+        "crowd_qualifications_screening": "Yes",
+        "annotator_training": "Yes",
+        "language_proficiency": "Native",
+        "expertise_level": "Low (e.g. Crowd)",
+        "payment_currency": "USD",
+        "compensation": "13.5",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "Yes",
+        "education_reported": "Yes",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "Yes"
+      }
+    ],
+    "human_subtasks": [
+      {
+        "paper_experiment_id": "2024.acl-long.754-1",
+        "nlp_task_type": "Closed-label classification",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "Krippendorff's α"
+        ],
+        "iaa_value": [
+          "0.81"
+        ],
+        "annotators_per_item": "3",
+        "total_annotators": "Not reported",
+        "total_annotated_items": "10625",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Profilic",
+        "crowd_qualifications_screening": "Yes",
+        "annotator_training": "Yes",
+        "language_proficiency": "Not reported",
+        "expertise_level": "Low (e.g. Crowd)",
+        "payment_currency": "USD",
+        "compensation": "13.5",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "No",
+        "education_reported": "Yes",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "Yes",
+        "disagreement_resolution_adjudication": "Yes"
+      }
+    ],
+    "paper_id": "2024.acl-long.754"
+  },
+  {
+    "custom_id": "match-2024.emnlp-main.1050-christian",
+    "llm_subtasks": [
+      {
+        "paper_experiment_id": "2024.emnlp-main.1050-christian-1",
+        "nlp_task_type": "Span-level or structural annotation",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "Cohen's κ"
+        ],
+        "iaa_value": [
+          "0.77"
+        ],
+        "annotators_per_item": "Not reported",
+        "total_annotators": "3",
+        "total_annotated_items": "1093",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Recruiting not via crowdsourcing platform",
+        "crowd_qualifications_screening": "NA",
+        "annotator_training": "No",
+        "language_proficiency": "Not reported",
+        "expertise_level": "Medium (e.g. Student in the relevant field)",
+        "payment_currency": "Not reported",
+        "compensation": "Not reported",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "No",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "Yes"
+      }
+    ],
+    "human_subtasks": [
+      {
+        "paper_experiment_id": "2024.emnlp-main.1050-1",
+        "nlp_task_type": "Span-level or structural annotation",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "Cohen's κ"
+        ],
+        "iaa_value": [
+          "0.76"
+        ],
+        "annotators_per_item": "Not reported",
+        "total_annotators": "Not reported",
+        "total_annotated_items": "Not reported",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Recruiting not via crowdsourcing platform",
+        "crowd_qualifications_screening": "Not reported",
+        "annotator_training": "No",
+        "language_proficiency": "Not reported",
+        "expertise_level": "High (e.g. Expert)",
+        "payment_currency": "Not reported",
+        "compensation": "Not reported",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "No",
+        "education_reported": "Yes",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "Yes",
+        "disagreement_resolution_adjudication": "NA"
+      }
+    ],
+    "paper_id": "2024.emnlp-main.1050"
+  },
+  {
+    "custom_id": "match-2024.iclr-main.1-christian",
+    "llm_subtasks": [
+      {
+        "paper_experiment_id": "2024.iclr-main.1-christian-1",
+        "nlp_task_type": "Comparative / preference judgments",
+        "guidelines_released": "No",
+        "iaa_metric_name": [
+          "Spearman",
+          "Spearman"
+        ],
+        "iaa_value": [
+          "0.6",
+          "0.58"
+        ],
+        "annotators_per_item": "4",
+        "total_annotators": "10",
+        "total_annotated_items": "100",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Recruiting not via crowdsourcing platform",
+        "crowd_qualifications_screening": "NA",
+        "annotator_training": "No",
+        "language_proficiency": "Not reported",
+        "expertise_level": "High (e.g. Expert)",
+        "payment_currency": "Not reported",
+        "compensation": "Not reported",
+        "age_reported": "No",
+        "gender_reported": "Yes",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "No",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "NA"
+      }
+    ],
+    "human_subtasks": [
+      {
+        "paper_experiment_id": "2024.iclr-main.1-1",
+        "nlp_task_type": "Comparative / preference judgments",
+        "guidelines_released": "No",
+        "iaa_metric_name": [
+          "Other"
+        ],
+        "iaa_value": [
+          "NA"
+        ],
+        "annotators_per_item": "Not reported",
+        "total_annotators": "4",
+        "total_annotated_items": "100",
+        "items_per_annotator": "25",
+        "recruitment": "Any authors as annotators",
+        "crowd_qualifications_screening": "Not reported",
+        "annotator_training": "No",
+        "language_proficiency": "Not reported",
+        "expertise_level": "High (e.g. Expert)",
+        "payment_currency": "Not reported",
+        "compensation": "Not reported",
+        "age_reported": "No",
+        "gender_reported": "Yes",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "No",
+        "education_reported": "Yes",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "NA"
+      },
+      {
+        "paper_experiment_id": "2024.iclr-main.1-1",
+        "nlp_task_type": "Comparative / preference judgments",
+        "guidelines_released": "No",
+        "iaa_metric_name": [
+          "Other"
+        ],
+        "iaa_value": [
+          "NA"
+        ],
+        "annotators_per_item": "10",
+        "total_annotators": "Not reported",
+        "total_annotated_items": "100",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Amazon Turks",
+        "crowd_qualifications_screening": "Not reported",
+        "annotator_training": "No",
+        "language_proficiency": "Not reported",
+        "expertise_level": "Low (e.g. Crowd)",
+        "payment_currency": "Not reported",
+        "compensation": "Not reported",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "No",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "NA"
+      }
+    ],
+    "paper_id": "2024.iclr-main.1"
+  },
+  {
+    "custom_id": "match-2024.naacl-long.245-chris",
+    "llm_subtasks": [
+      {
+        "paper_experiment_id": "2024.naacl-long.245-chris-lotta-1",
+        "nlp_task_type": "Span-level or structural annotation",
+        "guidelines_released": "No",
+        "iaa_metric_name": [
+          "Not reported"
+        ],
+        "iaa_value": [
+          "NA"
+        ],
+        "annotators_per_item": "2",
+        "total_annotators": "2",
+        "total_annotated_items": "3275",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Recruiting not via crowdsourcing platform",
+        "crowd_qualifications_screening": "NA",
+        "annotator_training": "No",
+        "language_proficiency": "Not reported",
+        "expertise_level": "Medium (e.g. Student in the relevant field)",
+        "payment_currency": "Not reported",
+        "compensation": "Not reported",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "No",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "Yes"
+      }
+    ],
+    "human_subtasks": [
+      {
+        "paper_experiment_id": "2024.naacl-long.245-1",
+        "nlp_task_type": "Span-level or structural annotation",
+        "guidelines_released": "No",
+        "iaa_metric_name": [
+          "Other"
+        ],
+        "iaa_value": [
+          "NA"
+        ],
+        "annotators_per_item": "3",
+        "total_annotators": "3",
+        "total_annotated_items": "Not reported",
+        "items_per_annotator": "5013",
+        "recruitment": "Not reported",
+        "crowd_qualifications_screening": "Not reported",
+        "annotator_training": "No",
+        "language_proficiency": "Not reported",
+        "expertise_level": "Medium (e.g. Student in the relevant field)",
+        "payment_currency": "Not reported",
+        "compensation": "Not reported",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "No",
+        "education_reported": "Yes",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "Yes"
+      }
+    ],
+    "paper_id": "2024.naacl-long.245"
+  },
+  {
+    "custom_id": "match-2024.naacl-long.245-lotta",
+    "llm_subtasks": [
+      {
+        "paper_experiment_id": "2024.naacl-long.245-chris-lotta-1",
+        "nlp_task_type": "Span-level or structural annotation",
+        "guidelines_released": "No",
+        "iaa_metric_name": [
+          "Not reported"
+        ],
+        "iaa_value": [
+          "NA"
+        ],
+        "annotators_per_item": "2",
+        "total_annotators": "2",
+        "total_annotated_items": "3275",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Recruiting not via crowdsourcing platform",
+        "crowd_qualifications_screening": "NA",
+        "annotator_training": "No",
+        "language_proficiency": "Not reported",
+        "expertise_level": "Medium (e.g. Student in the relevant field)",
+        "payment_currency": "Not reported",
+        "compensation": "Not reported",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "No",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "Yes"
+      }
+    ],
+    "human_subtasks": [
+      {
+        "paper_experiment_id": "2024.naacl-long.245-1",
+        "nlp_task_type": "Span-level or structural annotation",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "F1 agreement"
+        ],
+        "iaa_value": [
+          "0.87"
+        ],
+        "annotators_per_item": "3",
+        "total_annotators": "3",
+        "total_annotated_items": "5013",
+        "items_per_annotator": "5013",
+        "recruitment": "Recruiting not via crowdsourcing platform",
+        "crowd_qualifications_screening": "Not reported",
+        "annotator_training": "No",
+        "language_proficiency": "Not reported",
+        "expertise_level": "Medium (e.g. Student in the relevant field)",
+        "payment_currency": "Not reported",
+        "compensation": "Not reported",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "No",
+        "education_reported": "Yes",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "Yes"
+      }
+    ],
+    "paper_id": "2024.naacl-long.245"
+  },
+  {
+    "custom_id": "match-2024.naacl-long.362-subhadeep",
+    "llm_subtasks": [
+      {
+        "paper_experiment_id": "2024.naacl-long.362-subhadeep-steffen-chris-1",
+        "nlp_task_type": "Closed-label classification",
+        "guidelines_released": "No",
+        "iaa_metric_name": [
+          "Total agreement"
+        ],
+        "iaa_value": [
+          "NA"
+        ],
+        "annotators_per_item": "2",
+        "total_annotators": "Not reported",
+        "total_annotated_items": "Not reported",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Recruiting not via crowdsourcing platform",
+        "crowd_qualifications_screening": "NA",
+        "annotator_training": "No",
+        "language_proficiency": "Native",
+        "expertise_level": "Medium (e.g. Student in the relevant field)",
+        "payment_currency": "Not reported",
+        "compensation": "Not reported",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "No",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "Yes",
+        "disagreement_resolution_adjudication": "Yes"
+      }
+    ],
+    "human_subtasks": [
+      {
+        "paper_experiment_id": "2024.naacl-long.362-1",
+        "nlp_task_type": "Closed-label classification",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "Other"
+        ],
+        "iaa_value": [
+          "NA"
+        ],
+        "annotators_per_item": "Not reported",
+        "total_annotators": "Not reported",
+        "total_annotated_items": "Not reported",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Not reported",
+        "crowd_qualifications_screening": "Not reported",
+        "annotator_training": "Yes",
+        "language_proficiency": "Native",
+        "expertise_level": "Medium (e.g. Student in the relevant field)",
+        "payment_currency": "Not reported",
+        "compensation": "Not reported",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "Yes",
+        "nation_residence_reported": "Yes",
+        "education_reported": "Yes",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "Yes",
+        "disagreement_resolution_adjudication": "NA"
+      }
+    ],
+    "paper_id": "2024.naacl-long.362"
+  },
+  {
+    "custom_id": "match-2024.naacl-long.362-steffen",
+    "llm_subtasks": [
+      {
+        "paper_experiment_id": "2024.naacl-long.362-subhadeep-steffen-chris-1",
+        "nlp_task_type": "Closed-label classification",
+        "guidelines_released": "No",
+        "iaa_metric_name": [
+          "Total agreement"
+        ],
+        "iaa_value": [
+          "NA"
+        ],
+        "annotators_per_item": "2",
+        "total_annotators": "Not reported",
+        "total_annotated_items": "Not reported",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Recruiting not via crowdsourcing platform",
+        "crowd_qualifications_screening": "NA",
+        "annotator_training": "No",
+        "language_proficiency": "Native",
+        "expertise_level": "Medium (e.g. Student in the relevant field)",
+        "payment_currency": "Not reported",
+        "compensation": "Not reported",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "No",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "Yes",
+        "disagreement_resolution_adjudication": "Yes"
+      }
+    ],
+    "human_subtasks": [
+      {
+        "paper_experiment_id": "2024.naacl-long.362-1",
+        "nlp_task_type": "Closed-label classification",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "Not reported"
+        ],
+        "iaa_value": [
+          "NA"
+        ],
+        "annotators_per_item": "2",
+        "total_annotators": "Not reported",
+        "total_annotated_items": "449",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Not reported",
+        "crowd_qualifications_screening": "Not reported",
+        "annotator_training": "No",
+        "language_proficiency": "Native",
+        "expertise_level": "Medium (e.g. Student in the relevant field)",
+        "payment_currency": "Not reported",
+        "compensation": "Not reported",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "Yes",
+        "education_reported": "Yes",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "Yes",
+        "disagreement_resolution_adjudication": "Yes"
+      }
+    ],
+    "paper_id": "2024.naacl-long.362"
+  },
+  {
+    "custom_id": "match-2024.naacl-long.362-chris",
+    "llm_subtasks": [
+      {
+        "paper_experiment_id": "2024.naacl-long.362-subhadeep-steffen-chris-1",
+        "nlp_task_type": "Closed-label classification",
+        "guidelines_released": "No",
+        "iaa_metric_name": [
+          "Total agreement"
+        ],
+        "iaa_value": [
+          "NA"
+        ],
+        "annotators_per_item": "2",
+        "total_annotators": "Not reported",
+        "total_annotated_items": "Not reported",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Recruiting not via crowdsourcing platform",
+        "crowd_qualifications_screening": "NA",
+        "annotator_training": "No",
+        "language_proficiency": "Native",
+        "expertise_level": "Medium (e.g. Student in the relevant field)",
+        "payment_currency": "Not reported",
+        "compensation": "Not reported",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "No",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "Yes",
+        "disagreement_resolution_adjudication": "Yes"
+      }
+    ],
+    "human_subtasks": [
+      {
+        "paper_experiment_id": "2024.naacl-long.362-1",
+        "nlp_task_type": "Closed-label classification",
+        "guidelines_released": "No",
+        "iaa_metric_name": [
+          "Other"
+        ],
+        "iaa_value": [
+          "NA"
+        ],
+        "annotators_per_item": "2",
+        "total_annotators": "3",
+        "total_annotated_items": "Not reported",
+        "items_per_annotator": "449",
+        "recruitment": "Not reported",
+        "crowd_qualifications_screening": "Not reported",
+        "annotator_training": "No",
+        "language_proficiency": "Native",
+        "expertise_level": "Medium (e.g. Student in the relevant field)",
+        "payment_currency": "Not reported",
+        "compensation": "Not reported",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "Yes",
+        "education_reported": "Yes",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "Yes"
+      },
+      {
+        "paper_experiment_id": "2024.naacl-long.362-1",
+        "nlp_task_type": "Closed-label classification",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "Not reported"
+        ],
+        "iaa_value": [
+          "NA"
+        ],
+        "annotators_per_item": "1",
+        "total_annotators": "1",
+        "total_annotated_items": "Not reported",
+        "items_per_annotator": "150",
+        "recruitment": "Not reported",
+        "crowd_qualifications_screening": "Not reported",
+        "annotator_training": "No",
+        "language_proficiency": "Native",
+        "expertise_level": "Medium (e.g. Student in the relevant field)",
+        "payment_currency": "Not reported",
+        "compensation": "Not reported",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "Yes",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "NA"
+      }
+    ],
+    "paper_id": "2024.naacl-long.362"
+  },
+  {
+    "custom_id": "match-2024.nips-main.2-christian",
+    "llm_subtasks": [
+      {
+        "paper_experiment_id": "2024.nips-main.2-christian-1",
+        "nlp_task_type": "Comparative / preference judgments",
+        "guidelines_released": "No",
+        "iaa_metric_name": [
+          "Not reported"
+        ],
+        "iaa_value": [
+          "NA"
+        ],
+        "annotators_per_item": "Not reported",
+        "total_annotators": "Not reported",
+        "total_annotated_items": "100",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Recruiting not via crowdsourcing platform",
+        "crowd_qualifications_screening": "NA",
+        "annotator_training": "No",
+        "language_proficiency": "Not reported",
+        "expertise_level": "High (e.g. Expert)",
+        "payment_currency": "Not reported",
+        "compensation": "Not reported",
+        "age_reported": "No",
+        "gender_reported": "Yes",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "No",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "NA"
+      }
+    ],
+    "human_subtasks": [
+      {
+        "paper_experiment_id": "2024.nips-main.2-1",
+        "nlp_task_type": "Comparative / preference judgments",
+        "guidelines_released": "No",
+        "iaa_metric_name": [
+          "Other"
+        ],
+        "iaa_value": [
+          "NA"
+        ],
+        "annotators_per_item": "Not reported",
+        "total_annotators": "11",
+        "total_annotated_items": "Not reported",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Any authors as annotators",
+        "crowd_qualifications_screening": "Not reported",
+        "annotator_training": "No",
+        "language_proficiency": "Not reported",
+        "expertise_level": "High (e.g. Expert)",
+        "payment_currency": "Not reported",
+        "compensation": "Not reported",
+        "age_reported": "No",
+        "gender_reported": "Yes",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "No",
+        "education_reported": "Yes",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "NA"
+      }
+    ],
+    "paper_id": "2024.nips-main.2"
+  },
+  {
+    "custom_id": "match-2025.acl-long.1311-lisa",
+    "llm_subtasks": [
+      {
+        "paper_experiment_id": "2025.acl-long.1311-lisa-lotta-1",
+        "nlp_task_type": "Span-level or structural annotation",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "F1 agreement"
+        ],
+        "iaa_value": [
+          "NA"
+        ],
+        "annotators_per_item": "2",
+        "total_annotators": "7",
+        "total_annotated_items": "1301",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Any authors as annotators",
+        "crowd_qualifications_screening": "NA",
+        "annotator_training": "Yes",
+        "language_proficiency": "Mixed",
+        "expertise_level": "High (e.g. Expert)",
+        "payment_currency": "Other",
+        "compensation": "154 JPY per sentence",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "No",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "Yes",
+        "disagreement_resolution_adjudication": "Yes"
+      }
+    ],
+    "human_subtasks": [
+      {
+        "paper_experiment_id": "2025.acl-long.1311-1",
+        "nlp_task_type": "Other",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "F1 agreement"
+        ],
+        "iaa_value": [
+          "0.37"
+        ],
+        "annotators_per_item": "2",
+        "total_annotators": "7",
+        "total_annotated_items": "1300",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Recruiting not via crowdsourcing platform",
+        "crowd_qualifications_screening": "Not reported",
+        "annotator_training": "Yes",
+        "language_proficiency": "Mixed",
+        "expertise_level": "High (e.g. Expert)",
+        "payment_currency": "Other",
+        "compensation": "154 PYJ",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "No",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "Yes"
+      }
+    ],
+    "paper_id": "2025.acl-long.1311"
+  },
+  {
+    "custom_id": "match-2025.acl-long.1311-lotta",
+    "llm_subtasks": [
+      {
+        "paper_experiment_id": "2025.acl-long.1311-lisa-lotta-1",
+        "nlp_task_type": "Span-level or structural annotation",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "F1 agreement"
+        ],
+        "iaa_value": [
+          "NA"
+        ],
+        "annotators_per_item": "2",
+        "total_annotators": "7",
+        "total_annotated_items": "1301",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Any authors as annotators",
+        "crowd_qualifications_screening": "NA",
+        "annotator_training": "Yes",
+        "language_proficiency": "Mixed",
+        "expertise_level": "High (e.g. Expert)",
+        "payment_currency": "Other",
+        "compensation": "154 JPY per sentence",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "No",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "Yes",
+        "disagreement_resolution_adjudication": "Yes"
+      }
+    ],
+    "human_subtasks": [
+      {
+        "paper_experiment_id": "2025.acl-long.1311-1",
+        "nlp_task_type": "Span-level or structural annotation",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "F1 agreement"
+        ],
+        "iaa_value": [
+          "0.37"
+        ],
+        "annotators_per_item": "2",
+        "total_annotators": "7",
+        "total_annotated_items": "1300",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Any authors as annotators",
+        "crowd_qualifications_screening": "Not reported",
+        "annotator_training": "Yes",
+        "language_proficiency": "Mixed",
+        "expertise_level": "Medium (e.g. Student in the relevant field)",
+        "payment_currency": "Other",
+        "compensation": "154 JPY per sentence",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "No",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "Yes"
+      }
+    ],
+    "paper_id": "2025.acl-long.1311"
+  },
+  {
+    "custom_id": "match-2025.iccv-main.3-christian",
+    "llm_subtasks": [
+      {
+        "paper_experiment_id": "2025.iccv-main.3-christian-1",
+        "nlp_task_type": "Comparative / preference judgments",
+        "guidelines_released": "No",
+        "iaa_metric_name": [
+          "Spearman",
+          "Spearman"
+        ],
+        "iaa_value": [
+          "0.68",
+          "0.76"
+        ],
+        "annotators_per_item": "Not reported",
+        "total_annotators": "13",
+        "total_annotated_items": "100",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Recruiting not via crowdsourcing platform",
+        "crowd_qualifications_screening": "NA",
+        "annotator_training": "No",
+        "language_proficiency": "Not reported",
+        "expertise_level": "High (e.g. Expert)",
+        "payment_currency": "Not reported",
+        "compensation": "Not reported",
+        "age_reported": "No",
+        "gender_reported": "Yes",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "No",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "NA"
+      }
+    ],
+    "human_subtasks": [
+      {
+        "paper_experiment_id": "2025.iccv-main.3-1",
+        "nlp_task_type": "Comparative / preference judgments",
+        "guidelines_released": "No",
+        "iaa_metric_name": [
+          "Other"
+        ],
+        "iaa_value": [
+          "NA"
+        ],
+        "annotators_per_item": "Not reported",
+        "total_annotators": "13",
+        "total_annotated_items": "100",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Any authors as annotators",
+        "crowd_qualifications_screening": "Not reported",
+        "annotator_training": "No",
+        "language_proficiency": "Not reported",
+        "expertise_level": "High (e.g. Expert)",
+        "payment_currency": "Not reported",
+        "compensation": "Not reported",
+        "age_reported": "No",
+        "gender_reported": "Yes",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "No",
+        "education_reported": "Yes",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "NA"
+      }
+    ],
+    "paper_id": "2025.iccv-main.3"
+  },
+  {
+    "custom_id": "match-2026.tacl-main.1-chris",
+    "llm_subtasks": [
+      {
+        "paper_experiment_id": "2026.tacl-main.1-chris-subhadeep-1",
+        "nlp_task_type": "Ordinal / scalar rating",
+        "guidelines_released": "No",
+        "iaa_metric_name": [
+          "Krippendorff's α"
+        ],
+        "iaa_value": [
+          "NA"
+        ],
+        "annotators_per_item": "3",
+        "total_annotators": "77",
+        "total_annotated_items": "2000",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Profilic",
+        "crowd_qualifications_screening": "Yes",
+        "annotator_training": "No",
+        "language_proficiency": "Not reported",
+        "expertise_level": "Low (e.g. Crowd)",
+        "payment_currency": "USD",
+        "compensation": "Not reported",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "No",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "Yes",
+        "disagreement_resolution_adjudication": "Yes"
+      },
+      {
+        "paper_experiment_id": "2026.tacl-main.1-chris-subhadeep-2",
+        "nlp_task_type": "Comparative / preference judgments",
+        "guidelines_released": "No",
+        "iaa_metric_name": [
+          "Krippendorff's α"
+        ],
+        "iaa_value": [
+          "0.96"
+        ],
+        "annotators_per_item": "3",
+        "total_annotators": "3",
+        "total_annotated_items": "480",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Recruiting not via crowdsourcing platform",
+        "crowd_qualifications_screening": "NA",
+        "annotator_training": "No",
+        "language_proficiency": "Not reported",
+        "expertise_level": "Not reported",
+        "payment_currency": "Not reported",
+        "compensation": "Not reported",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "No",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "NA"
+      }
+    ],
+    "human_subtasks": [
+      {
+        "paper_experiment_id": "2026.tacl-main.1-1",
+        "nlp_task_type": "Ordinal / scalar rating",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "Krippendorff's α"
+        ],
+        "iaa_value": [
+          "0.4"
+        ],
+        "annotators_per_item": "3",
+        "total_annotators": "77",
+        "total_annotated_items": "2000",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Profilic",
+        "crowd_qualifications_screening": "Yes",
+        "annotator_training": "No",
+        "language_proficiency": "Native",
+        "expertise_level": "Medium (e.g. Student in the relevant field)",
+        "payment_currency": "USD",
+        "compensation": "1025",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "Yes",
+        "education_reported": "Yes",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "NA"
+      },
+      {
+        "paper_experiment_id": "2026.tacl-main.1-1",
+        "nlp_task_type": "Ordinal / scalar rating",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "Krippendorff's α"
+        ],
+        "iaa_value": [
+          "0.6"
+        ],
+        "annotators_per_item": "3",
+        "total_annotators": "3",
+        "total_annotated_items": "380",
+        "items_per_annotator": "380",
+        "recruitment": "Any authors as annotators",
+        "crowd_qualifications_screening": "Not reported",
+        "annotator_training": "No",
+        "language_proficiency": "Non-native",
+        "expertise_level": "Medium (e.g. Student in the relevant field)",
+        "payment_currency": "Not reported",
+        "compensation": "Not reported",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "No",
+        "education_reported": "Yes",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "NA"
+      },
+      {
+        "paper_experiment_id": "2026.tacl-main.1-1",
+        "nlp_task_type": "Comparative / preference judgments",
+        "guidelines_released": "No",
+        "iaa_metric_name": [
+          "Krippendorff's α"
+        ],
+        "iaa_value": [
+          "0.96"
+        ],
+        "annotators_per_item": "3",
+        "total_annotators": "3",
+        "total_annotated_items": "480",
+        "items_per_annotator": "480",
+        "recruitment": "Recruiting not via crowdsourcing platform",
+        "crowd_qualifications_screening": "Not reported",
+        "annotator_training": "No",
+        "language_proficiency": "Non-native",
+        "expertise_level": "Medium (e.g. Student in the relevant field)",
+        "payment_currency": "Not reported",
+        "compensation": "Not reported",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "No",
+        "education_reported": "Yes",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "NA"
+      }
+    ],
+    "paper_id": "2026.tacl-main.1"
+  },
+  {
+    "custom_id": "match-2026.tacl-main.1-subhadeep",
+    "llm_subtasks": [
+      {
+        "paper_experiment_id": "2026.tacl-main.1-chris-subhadeep-1",
+        "nlp_task_type": "Ordinal / scalar rating",
+        "guidelines_released": "No",
+        "iaa_metric_name": [
+          "Krippendorff's α"
+        ],
+        "iaa_value": [
+          "NA"
+        ],
+        "annotators_per_item": "3",
+        "total_annotators": "77",
+        "total_annotated_items": "2000",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Profilic",
+        "crowd_qualifications_screening": "Yes",
+        "annotator_training": "No",
+        "language_proficiency": "Not reported",
+        "expertise_level": "Low (e.g. Crowd)",
+        "payment_currency": "USD",
+        "compensation": "Not reported",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "No",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "Yes",
+        "disagreement_resolution_adjudication": "Yes"
+      },
+      {
+        "paper_experiment_id": "2026.tacl-main.1-chris-subhadeep-2",
+        "nlp_task_type": "Comparative / preference judgments",
+        "guidelines_released": "No",
+        "iaa_metric_name": [
+          "Krippendorff's α"
+        ],
+        "iaa_value": [
+          "0.96"
+        ],
+        "annotators_per_item": "3",
+        "total_annotators": "3",
+        "total_annotated_items": "480",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Recruiting not via crowdsourcing platform",
+        "crowd_qualifications_screening": "NA",
+        "annotator_training": "No",
+        "language_proficiency": "Not reported",
+        "expertise_level": "Not reported",
+        "payment_currency": "Not reported",
+        "compensation": "Not reported",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "No",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "NA"
+      }
+    ],
+    "human_subtasks": [
+      {
+        "paper_experiment_id": "2026.tacl-main.1-1",
+        "nlp_task_type": "Ordinal / scalar rating",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "Krippendorff's α"
+        ],
+        "iaa_value": [
+          "0.4"
+        ],
+        "annotators_per_item": "3",
+        "total_annotators": "77",
+        "total_annotated_items": "2000",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Profilic",
+        "crowd_qualifications_screening": "Yes",
+        "annotator_training": "No",
+        "language_proficiency": "Native",
+        "expertise_level": "Medium (e.g. Student in the relevant field)",
+        "payment_currency": "USD",
+        "compensation": "1025",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "Yes",
+        "education_reported": "Yes",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "NA"
+      }
+    ],
+    "paper_id": "2026.tacl-main.1"
+  }
+]

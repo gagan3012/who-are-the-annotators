@@ -1,0 +1,66 @@
+{
+  "paper_id": "2026.tacl-main.1-chris-subhadeep",
+  "skip": false,
+  "experiments": [
+    {
+      "paper_experiment_id": "2026.tacl-main.1-chris-subhadeep-1",
+      "nlp_task_type": "Ordinal / scalar rating",
+      "guidelines_released": "No",
+      "iaa_metric_name": [
+        "Krippendorff's α"
+      ],
+      "iaa_value": [
+        "NA"
+      ],
+      "annotators_per_item": "3",
+      "total_annotators": "77",
+      "total_annotated_items": "2000",
+      "items_per_annotator": "Not reported",
+      "recruitment": "Profilic",
+      "crowd_qualifications_screening": "Yes",
+      "annotator_training": "No",
+      "language_proficiency": "Not reported",
+      "expertise_level": "Low (e.g. Crowd)",
+      "payment_currency": "USD",
+      "compensation": "Not reported",
+      "age_reported": "No",
+      "gender_reported": "No",
+      "nation_origin_reported": "No",
+      "nation_residence_reported": "No",
+      "education_reported": "No",
+      "political_orientation_reported": "No",
+      "quality_control_filtering": "Yes",
+      "disagreement_resolution_adjudication": "Yes"
+    },
+    {
+      "paper_experiment_id": "2026.tacl-main.1-chris-subhadeep-2",
+      "nlp_task_type": "Comparative / preference judgments",
+      "guidelines_released": "No",
+      "iaa_metric_name": [
+        "Krippendorff's α"
+      ],
+      "iaa_value": [
+        "0.96"
+      ],
+      "annotators_per_item": "3",
+      "total_annotators": "3",
+      "total_annotated_items": "480",
+      "items_per_annotator": "Not reported",
+      "recruitment": "Recruiting not via crowdsourcing platform",
+      "crowd_qualifications_screening": "NA",
+      "annotator_training": "No",
+      "language_proficiency": "Not reported",
+      "expertise_level": "Not reported",
+      "payment_currency": "Not reported",
+      "compensation": "Not reported",
+      "age_reported": "No",
+      "gender_reported": "No",
+      "nation_origin_reported": "No",
+      "nation_residence_reported": "No",
+      "education_reported": "No",
+      "political_orientation_reported": "No",
+      "quality_control_filtering": "No",
+      "disagreement_resolution_adjudication": "NA"
+    }
+  ]
+}

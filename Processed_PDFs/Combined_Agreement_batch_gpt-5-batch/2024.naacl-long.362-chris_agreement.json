@@ -1,0 +1,72 @@
+{
+  "paper_id": "2024.naacl-long.362",
+  "skip": false,
+  "aligned_subtasks": [
+    {
+      "paper_experiment_id": "2024.naacl-long.362-1",
+      "llm": {
+        "paper_experiment_id": "2024.naacl-long.362-1",
+        "nlp_task_type": "Closed-label classification",
+        "guidelines_released": "No",
+        "iaa_metric_name": [
+          "Total agreement"
+        ],
+        "iaa_value": [
+          "NA"
+        ],
+        "annotators_per_item": "2",
+        "total_annotators": "Not reported",
+        "total_annotated_items": "Not reported",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Recruiting not via crowdsourcing platform",
+        "crowd_qualifications_screening": "NA",
+        "annotator_training": "No",
+        "language_proficiency": "Native",
+        "expertise_level": "Medium (e.g. Student in the relevant field)",
+        "payment_currency": "Not reported",
+        "compensation": "Not reported",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "No",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "Yes",
+        "disagreement_resolution_adjudication": "Yes"
+      },
+      "human": {
+        "paper_experiment_id": "2024.naacl-long.362-1",
+        "nlp_task_type": "Closed-label classification",
+        "guidelines_released": "No",
+        "iaa_metric_name": [
+          "Other"
+        ],
+        "iaa_value": [
+          "NA"
+        ],
+        "annotators_per_item": "2",
+        "total_annotators": "3",
+        "total_annotated_items": "Not reported",
+        "items_per_annotator": "449",
+        "recruitment": "Not reported",
+        "crowd_qualifications_screening": "Not reported",
+        "annotator_training": "No",
+        "language_proficiency": "Native",
+        "expertise_level": "Medium (e.g. Student in the relevant field)",
+        "payment_currency": "Not reported",
+        "compensation": "Not reported",
+        "age_reported": "No",
+        "gender_reported": "No",
+        "nation_origin_reported": "No",
+        "nation_residence_reported": "Yes",
+        "education_reported": "Yes",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "Yes"
+      },
+      "match_confidence": "high"
+    }
+  ],
+  "match_method": "llm",
+  "annotator": "chris"
+}

@@ -1,0 +1,32 @@
+{
+  "batch_id": "batch_aee1ff92-1a81-4296-8e29-d4931a1c5dbd",
+  "prefix": "matching",
+  "use_blob": true,
+  "custom_ids": [
+    "match-2021.acl-long.247-subhadeep",
+    "match-2021.acl-long.247-lisa",
+    "match-2021.acl-long.537-lisa",
+    "match-2021.acl-long.537-lotta",
+    "match-2021.acl-long.566-lisa",
+    "match-2023.acl-long.711-subhadeep",
+    "match-2023.acl-long.711-yanran",
+    "match-2023.acl-long.711-lisa",
+    "match-2023.acl-long.711-maria",
+    "match-2024.acl-long.754-christian",
+    "match-2024.emnlp-main.1050-christian",
+    "match-2024.iclr-main.1-christian",
+    "match-2024.naacl-long.245-chris",
+    "match-2024.naacl-long.245-lotta",
+    "match-2024.naacl-long.362-subhadeep",
+    "match-2024.naacl-long.362-steffen",
+    "match-2024.naacl-long.362-chris",
+    "match-2024.nips-main.2-christian",
+    "match-2025.acl-long.1311-lisa",
+    "match-2025.acl-long.1311-lotta",
+    "match-2025.iccv-main.3-christian",
+    "match-2026.tacl-main.1-chris",
+    "match-2026.tacl-main.1-subhadeep"
+  ],
+  "output_dir": "/alt/aidr-multimodal/exp_genai_text_evaluation/src/data_annot/Processed_PDFs/Combined_Agreement_batch_gpt-5-batch",
+  "submitted_at": "2026-03-09 01:18:49"
+}

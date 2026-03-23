@@ -1,0 +1,36 @@
+{
+  "paper_id": "2021.acl-long.566-lisa-maria",
+  "skip": false,
+  "experiments": [
+    {
+      "paper_experiment_id": "2021.acl-long.566-lisa-maria-1",
+      "nlp_task_type": "Closed-label classification",
+      "guidelines_released": "No",
+      "iaa_metric_name": [
+        "Not reported"
+      ],
+      "iaa_value": [
+        "NA"
+      ],
+      "annotators_per_item": "Not reported",
+      "total_annotators": "Not reported",
+      "total_annotated_items": "769",
+      "items_per_annotator": "Not reported",
+      "recruitment": "Any authors as annotators",
+      "crowd_qualifications_screening": "NA",
+      "annotator_training": "No",
+      "language_proficiency": "Not reported",
+      "expertise_level": "Not reported",
+      "payment_currency": "NA",
+      "compensation": "Not reported",
+      "age_reported": "No",
+      "gender_reported": "No",
+      "nation_origin_reported": "No",
+      "nation_residence_reported": "No",
+      "education_reported": "No",
+      "political_orientation_reported": "No",
+      "quality_control_filtering": "No",
+      "disagreement_resolution_adjudication": "NA"
+    }
+  ]
+}

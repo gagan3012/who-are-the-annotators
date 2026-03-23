@@ -1,0 +1,36 @@
+{
+  "paper_id": "2023.acl-short.140",
+  "skip": false,
+  "experiments": [
+    {
+      "paper_experiment_id": "2023.acl-short.140-1",
+      "nlp_task_type": "Comparative / preference judgments",
+      "guidelines_released": "Yes",
+      "iaa_metric_name": [
+        "Not reported"
+      ],
+      "iaa_value": [
+        "NA"
+      ],
+      "annotators_per_item": "Not reported",
+      "total_annotators": "Not reported",
+      "total_annotated_items": "Not reported",
+      "items_per_annotator": "Not reported",
+      "recruitment": "Amazon Turks",
+      "crowd_qualifications_screening": "Yes",
+      "annotator_training": "No",
+      "language_proficiency": "Not reported",
+      "expertise_level": "Low (e.g. Crowd)",
+      "payment_currency": "Not reported",
+      "compensation": "Not reported",
+      "age_reported": "No",
+      "gender_reported": "No",
+      "nation_origin_reported": "No",
+      "nation_residence_reported": "No",
+      "education_reported": "No",
+      "political_orientation_reported": "No",
+      "quality_control_filtering": "Yes",
+      "disagreement_resolution_adjudication": "NA"
+    }
+  ]
+}

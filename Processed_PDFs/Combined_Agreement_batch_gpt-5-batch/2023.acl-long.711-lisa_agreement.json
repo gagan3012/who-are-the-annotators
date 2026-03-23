@@ -1,0 +1,72 @@
+{
+  "paper_id": "2023.acl-long.711",
+  "skip": false,
+  "aligned_subtasks": [
+    {
+      "paper_experiment_id": "2023.acl-long.711-1",
+      "llm": {
+        "paper_experiment_id": "2023.acl-long.711-1",
+        "nlp_task_type": "Closed-label classification",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "Fleiss' κ"
+        ],
+        "iaa_value": [
+          "0.31"
+        ],
+        "annotators_per_item": "3",
+        "total_annotators": "14",
+        "total_annotated_items": "15000",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Other crowdsourcing platform",
+        "crowd_qualifications_screening": "Yes",
+        "annotator_training": "Yes",
+        "language_proficiency": "Mixed",
+        "expertise_level": "Low (e.g. Crowd)",
+        "payment_currency": "USD",
+        "compensation": "16",
+        "age_reported": "Yes",
+        "gender_reported": "Yes",
+        "nation_origin_reported": "Yes",
+        "nation_residence_reported": "Yes",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "Yes"
+      },
+      "human": {
+        "paper_experiment_id": "2023.acl-long.711-1",
+        "nlp_task_type": "Closed-label classification",
+        "guidelines_released": "Yes",
+        "iaa_metric_name": [
+          "Fleiss' κ"
+        ],
+        "iaa_value": [
+          "0.31"
+        ],
+        "annotators_per_item": "3",
+        "total_annotators": "14",
+        "total_annotated_items": "15000",
+        "items_per_annotator": "Not reported",
+        "recruitment": "Other crowdsourcing platform",
+        "crowd_qualifications_screening": "Yes",
+        "annotator_training": "Yes",
+        "language_proficiency": "Mixed",
+        "expertise_level": "Low (e.g. Crowd)",
+        "payment_currency": "USD",
+        "compensation": "16",
+        "age_reported": "Yes",
+        "gender_reported": "Yes",
+        "nation_origin_reported": "Yes",
+        "nation_residence_reported": "Yes",
+        "education_reported": "No",
+        "political_orientation_reported": "No",
+        "quality_control_filtering": "No",
+        "disagreement_resolution_adjudication": "NA"
+      },
+      "match_confidence": "high"
+    }
+  ],
+  "match_method": "llm",
+  "annotator": "lisa"
+}

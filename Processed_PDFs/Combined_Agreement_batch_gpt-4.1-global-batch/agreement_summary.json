@@ -1,0 +1,123 @@
+{
+  "total_pairs": 24,
+  "field_agreement": {
+    "nlp_task_type": {
+      "matches": 21,
+      "total": 24,
+      "rate": 0.875
+    },
+    "guidelines_released": {
+      "matches": 13,
+      "total": 24,
+      "rate": 0.5416666666666666
+    },
+    "iaa_metric_name": {
+      "matches": 16,
+      "total": 24,
+      "rate": 0.6666666666666666
+    },
+    "iaa_value": {
+      "matches": 21,
+      "total": 24,
+      "rate": 0.875
+    },
+    "annotators_per_item": {
+      "matches": 18,
+      "total": 24,
+      "rate": 0.75
+    },
+    "total_annotators": {
+      "matches": 19,
+      "total": 24,
+      "rate": 0.7916666666666666
+    },
+    "total_annotated_items": {
+      "matches": 17,
+      "total": 24,
+      "rate": 0.7083333333333334
+    },
+    "items_per_annotator": {
+      "matches": 20,
+      "total": 24,
+      "rate": 0.8333333333333334
+    },
+    "recruitment": {
+      "matches": 15,
+      "total": 24,
+      "rate": 0.625
+    },
+    "crowd_qualifications_screening": {
+      "matches": 22,
+      "total": 24,
+      "rate": 0.9166666666666666
+    },
+    "annotator_training": {
+      "matches": 22,
+      "total": 24,
+      "rate": 0.9166666666666666
+    },
+    "language_proficiency": {
+      "matches": 17,
+      "total": 24,
+      "rate": 0.7083333333333334
+    },
+    "expertise_level": {
+      "matches": 12,
+      "total": 24,
+      "rate": 0.5
+    },
+    "payment_currency": {
+      "matches": 22,
+      "total": 24,
+      "rate": 0.9166666666666666
+    },
+    "compensation": {
+      "matches": 20,
+      "total": 24,
+      "rate": 0.8333333333333334
+    },
+    "age_reported": {
+      "matches": 24,
+      "total": 24,
+      "rate": 1.0
+    },
+    "gender_reported": {
+      "matches": 22,
+      "total": 24,
+      "rate": 0.9166666666666666
+    },
+    "nation_origin_reported": {
+      "matches": 22,
+      "total": 24,
+      "rate": 0.9166666666666666
+    },
+    "nation_residence_reported": {
+      "matches": 17,
+      "total": 24,
+      "rate": 0.7083333333333334
+    },
+    "education_reported": {
+      "matches": 12,
+      "total": 24,
+      "rate": 0.5
+    },
+    "political_orientation_reported": {
+      "matches": 24,
+      "total": 24,
+      "rate": 1.0
+    },
+    "quality_control_filtering": {
+      "matches": 13,
+      "total": 24,
+      "rate": 0.5416666666666666
+    },
+    "disagreement_resolution_adjudication": {
+      "matches": 19,
+      "total": 24,
+      "rate": 0.7916666666666666
+    }
+  },
+  "overall_matches": 428,
+  "overall_total": 552,
+  "overall_rate": 0.7753623188405797
+}

@@ -1,0 +1,123 @@
+{
+  "total_pairs": 25,
+  "field_agreement": {
+    "nlp_task_type": {
+      "matches": 22,
+      "total": 25,
+      "rate": 0.88
+    },
+    "guidelines_released": {
+      "matches": 17,
+      "total": 25,
+      "rate": 0.68
+    },
+    "iaa_metric_name": {
+      "matches": 16,
+      "total": 25,
+      "rate": 0.64
+    },
+    "iaa_value": {
+      "matches": 16,
+      "total": 25,
+      "rate": 0.64
+    },
+    "annotators_per_item": {
+      "matches": 21,
+      "total": 25,
+      "rate": 0.84
+    },
+    "total_annotators": {
+      "matches": 19,
+      "total": 25,
+      "rate": 0.76
+    },
+    "total_annotated_items": {
+      "matches": 16,
+      "total": 25,
+      "rate": 0.64
+    },
+    "items_per_annotator": {
+      "matches": 19,
+      "total": 25,
+      "rate": 0.76
+    },
+    "recruitment": {
+      "matches": 15,
+      "total": 25,
+      "rate": 0.6
+    },
+    "crowd_qualifications_screening": {
+      "matches": 24,
+      "total": 25,
+      "rate": 0.96
+    },
+    "annotator_training": {
+      "matches": 23,
+      "total": 25,
+      "rate": 0.92
+    },
+    "language_proficiency": {
+      "matches": 20,
+      "total": 25,
+      "rate": 0.8
+    },
+    "expertise_level": {
+      "matches": 13,
+      "total": 25,
+      "rate": 0.52
+    },
+    "payment_currency": {
+      "matches": 21,
+      "total": 25,
+      "rate": 0.84
+    },
+    "compensation": {
+      "matches": 19,
+      "total": 25,
+      "rate": 0.76
+    },
+    "age_reported": {
+      "matches": 25,
+      "total": 25,
+      "rate": 1.0
+    },
+    "gender_reported": {
+      "matches": 25,
+      "total": 25,
+      "rate": 1.0
+    },
+    "nation_origin_reported": {
+      "matches": 23,
+      "total": 25,
+      "rate": 0.92
+    },
+    "nation_residence_reported": {
+      "matches": 17,
+      "total": 25,
+      "rate": 0.68
+    },
+    "education_reported": {
+      "matches": 11,
+      "total": 25,
+      "rate": 0.44
+    },
+    "political_orientation_reported": {
+      "matches": 25,
+      "total": 25,
+      "rate": 1.0
+    },
+    "quality_control_filtering": {
+      "matches": 13,
+      "total": 25,
+      "rate": 0.52
+    },
+    "disagreement_resolution_adjudication": {
+      "matches": 18,
+      "total": 25,
+      "rate": 0.72
+    }
+  },
+  "overall_matches": 438,
+  "overall_total": 575,
+  "overall_rate": 0.7617391304347826
+}
